@@ -1,0 +1,13 @@
+
+img
+{
+    width: 150px;
+    height: 150px;
+}
+
+.clsdisplay
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
