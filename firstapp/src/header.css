@@ -1,0 +1,21 @@
+h1
+{
+    background-color: blue;
+    margin: 0px;
+}
+
+div
+{
+    margin: auto;
+}
+#myheader
+{
+ background-color: yellow;
+ /* margin: 0px auto; */
+ text-align: center;
+}
+
+.clsforecolor
+{
+    color: red;
+}

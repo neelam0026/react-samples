@@ -1,6 +1,8 @@
+import Food from "./food"
 import "./fooditems.css"
 export default function FoodItems()
 {
+   let itemname="limetea"
 
  let fooditems=[
                 {   
@@ -23,21 +25,18 @@ export default function FoodItems()
 
 return(
   <div>
- 
-  <div className="clsdisplay">
+   <div className="clsdisplay">
   {
     fooditems.map( (fooditem)=>
                     (
-                      <div>
-                      <img src={fooditem.url} alt="image not found"/>
-                      <h4>{fooditem.itemname}</h4>
-                     </div>
+                <Food itemname={fooditem.itemname} url={fooditem.url} />    
                   )
              )
-  }
-  </div>
+  } 
+ 
+  </div>  
 
-
+{/* <Food itemname={itemname}/> */}
 
 
 

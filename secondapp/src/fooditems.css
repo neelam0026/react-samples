@@ -7,6 +7,8 @@ img
 
 .clsdisplay
 {
+    height: 80vh;
+    background-color: blue;
     display: flex;
     flex-direction: row;
     justify-content: space-around;

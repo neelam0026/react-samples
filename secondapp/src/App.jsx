@@ -1,17 +1,25 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 import Products from './products'
 import FoodItems from './fooditems'
+import Dashboard from './dashboard'
+import Employee from './employee'
 
 function App() {
-  
+
+    let items=["Tshirts","Skirts","Jeans"]
+    let companyname="REA"
+    let employeename="Mary"
   return (
     <div className='clsapp'>
-    <h1> ABC Marketting</h1>
-    {/* <Products/> */}
-    <FoodItems/>
+    {/* <h1> ABC Marketting</h1>
+    {/* <Products/>
+    <FoodItems/> 
+     <Dashboard company={companyname}/>
+    <Employee ename={employeename} cname={companyname}/>
+*/}
+
+   <FoodItems/>
 </div>
    
   )

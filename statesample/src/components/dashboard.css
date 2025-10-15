@@ -1,0 +1,8 @@
+.clsdashboard
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 80vh;
+    background-color: lightyellow
+}
