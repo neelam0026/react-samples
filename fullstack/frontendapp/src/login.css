@@ -1,0 +1,8 @@
+.clslogin
+{
+     display: flex;
+    flex-direction: column;
+    height: 250px;
+    width: 250px;
+    margin: 0px auto;
+}

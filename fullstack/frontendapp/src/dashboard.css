@@ -1,0 +1,14 @@
+.clsdashboard
+{
+  
+   
+    height: 80vh;
+    background-color: lightyellow
+}
+
+.clsview
+{
+  display: flex;
+    flex-direction: row;
+     justify-content: space-around;
+}
